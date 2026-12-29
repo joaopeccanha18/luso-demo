@@ -10,11 +10,13 @@ O Luso+ prepara quem vai fazer a prova da nacionalidade portuguesa, com cinco pe
 
 </div>
 
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/luso-demo/main/imagens/titulo-entrar-escuro.svg" /><img src="./imagens/titulo-entrar-claro.svg" alt="Como entrar" /></picture></h3>
+
 <div align="center">
 
 <a href="https://play.google.com/store/apps/details?id=org.imigrar.quiznacionalidade"><img src="./imagens/google-play.webp" width="230" alt="Disponível no Google Play" /></a>
 
-[**luso.imigrar.org**](https://luso.imigrar.org)
+No Android, pelo Google Play. No navegador, em [**app.lusoplus.imigrar.org**](https://app.lusoplus.imigrar.org), onde dá para responder a uma pergunta antes de criar a conta.<br/>O site de apresentação é o [**luso.imigrar.org**](https://luso.imigrar.org).
 
 </div>
 
